@@ -1,14 +1,47 @@
-body{background-image: url(compu.jpg);}
+body {
+    background-image: url(compu.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
 
-h1{text-align: center; text-decoration: color(srgb red green blue); color: white; 
-border:white; outline: 1px solid; text-shadow: 1px 2px black} 
+h1, h2, h3 {
+    text-align: center;
+    color: white;
+    text-shadow: 1px 2px black;
+}
 
-.sobremi{color:white;text-align: center;text-decoration: underline; text-shadow: 1px 2px black; font-size: 150%;}
+h1 {
+    text-decoration: none; /* No se recomienda la propiedad color(srgb...) */
+    border: 1px solid white; /* se recomienda usar shorthand */
+    outline: 1px solid white;
+}
 
-.miexperiencia{color: white;text-align: center; text-decoration: underline;text-shadow: 1px 2px black;font-size: 150%;}
+.sobremi, .miexperiencia {
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+    text-shadow: 1px 2px black;
+    font-size: 1.5rem; /* Unidad relativa para mejor escalabilidad */
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para mejor legibilidad */
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 10px;
+}
 
-#instagram{background-image: url(insta.jpg);border-radius: 70%}
+.contacto {
+    text-align: center;
+    display: flex; /* Centrado de los íconos */
+    justify-content: center;
+    gap: 20px; /* Espacio entre los íconos */
+    margin-top: 2rem;
+}
 
-#facebook{background-image: url(face.jpg);border-radius: 70%;}
-
-.contacto{text-align: center;}
+#instagram, #facebook {
+    border-radius: 70%;
+    width: 60px; /* Tamaño uniforme para los íconos */
+    height: 60px;
+    background-size: cover;
+}
